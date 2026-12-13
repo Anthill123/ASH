@@ -661,6 +661,26 @@
       }
       #hero-content-m3n4 .btn-outline { border-color: rgba(255,255,255,0.32); color: #dcdcdc; }
       #hero-content-m3n4 .btn-outline:hover { border-color: #fff; background: #fff; color: #0a0a0a; }
+      .hero-trust-line {
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        flex-wrap:wrap;
+        gap:8px 12px;
+        margin:18px auto 0;
+        font-family:'Montserrat',sans-serif;
+        font-size:11.5px;
+        font-weight:700;
+        letter-spacing:.25px;
+        color:#d0d0d0;
+      }
+      .hero-trust-line span { white-space:nowrap; }
+      .hero-trust-line .hero-trust-stars { color:#c9a84c; letter-spacing:1px; }
+      .hero-trust-line .trust-separator { color:#777; }
+      @media (max-width:640px) {
+        .hero-trust-line { max-width:330px; font-size:10.5px; line-height:1.6; }
+        .hero-trust-line .trust-separator { display:none; }
+      }
 
       /* Shine sweep on hover for every button style. */
       .btn-red, .btn-outline, .btn-white, .btn-primary { position: relative; overflow: hidden; }
@@ -1213,6 +1233,13 @@
                 <p data-id="43" class="font-body max-w-xl mx-auto" style="font-size:clamp(15px,2.5vw,18px);color:#aaaaaa;line-height:1.7;">
                     Financial planning, tax strategy, and bookkeeping for individuals, families, and business owners.
                 </p>
+                <div data-id="43b" class="hero-trust-line" aria-label="Google-reviewed, credentialed founder, Memphis office">
+                    <span class="hero-trust-stars">&#9733;&#9733;&#9733;&#9733;&#9733; Google-reviewed</span>
+                    <span class="trust-separator" aria-hidden="true">&bull;</span>
+                    <span>MSA credentialed founder</span>
+                    <span class="trust-separator" aria-hidden="true">&bull;</span>
+                    <span>Memphis office</span>
+                </div>
                 <div data-id="44" style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin-top:40px;">
                     <a data-id="45c" class="btn-red" href="javascript:void(0)" data-scroll="contact" id="hero-call-btn">Book a Free Discovery Call</a>
                     <a data-id="45b" class="btn-outline" href="javascript:void(0)" id="hero-intake-btn">Start Client Intake</a>
