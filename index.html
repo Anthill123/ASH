@@ -467,10 +467,13 @@
       .contact-inner { grid-template-columns: 0.85fr 1.15fr; gap: 60px; }
       .contact-right .intake-card { border:0; padding:0; background:transparent; }
       .contact-right .intake-done { padding:40px 24px; }
-      .quick-msg-wrap { margin-top:26px; padding-top:20px; border-top:1px solid #eee; text-align:center; }
-      .quick-msg-link { font-family:'Inter',sans-serif; font-size:13.5px; color:#777; text-decoration:underline; cursor:pointer; display:inline-block; }
-      .quick-msg-link:hover { color:#C8102E; }
-      .quick-msg-body { margin-top:22px; }
+      .quick-msg-wrap { margin-bottom:28px; padding-bottom:28px; border-bottom:1px solid #e5e5e5; }
+      .quick-msg-title { font-family:'Montserrat',sans-serif; font-size:20px; line-height:1.25; color:#0a0a0a; margin:0 0 8px; }
+      .quick-msg-intro { font-family:'Inter',sans-serif; font-size:13.5px; line-height:1.6; color:#777; margin:0 0 20px; }
+      .quick-msg-body { display:block; }
+      .detailed-intake-label { margin:0 0 18px; }
+      .detailed-intake-label strong { display:block; font-family:'Montserrat',sans-serif; font-size:15px; color:#0a0a0a; margin-bottom:5px; }
+      .detailed-intake-label span { display:block; font-family:'Inter',sans-serif; font-size:12.5px; line-height:1.55; color:#777; }
       .form-group { display: flex; flex-direction: column; margin-bottom: 18px; }
       .form-group label { font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #333; margin-bottom: 7px; font-family: 'Montserrat', sans-serif; }
       .form-group input, .form-group select, .form-group textarea { border: 1px solid #ddd; padding: 11px 14px; font-size: 14px; font-family: 'Inter', sans-serif; color: #111; outline: none; border-radius: 2px; transition: border-color 0.2s; background: #fafafa; }
@@ -1897,7 +1900,7 @@
                 <div data-id="170" class="contact-left">
                     <div data-id="171" class="section-label" style="color:rgba(255,255,255,0.6);">GET IN TOUCH</div>
                     <h2 data-id="172">Ready to Take Control of Your Financial Future?</h2>
-                    <p data-id="173">Answer a few questions so Anthony has everything he needs before your first conversation &mdash; about two minutes, and you can pick as many services as you need. Most clients choose more than one. Anthony reviews every intake and reaches out to you personally.</p>
+                    <p data-id="173">Start with a quick note if you are asking a question or testing fit. Or choose the detailed intake when you are ready to share more information. Anthony reviews every inquiry and reaches out personally.</p>
                     <div data-id="174" class="contact-info">
                         <div data-id="175" class="contact-info-item">
                             <span data-id="183c" class="contact-info-label">OFFICE:</span>
@@ -1907,6 +1910,40 @@
                     </div>
                 </div>
                 <div data-id="184" class="contact-right">
+                    <div data-id="qm0" class="quick-msg-wrap">
+                        <h3 data-id="qm1b" class="quick-msg-title">First step: Send a quick note</h3>
+                        <p data-id="qm2b" class="quick-msg-intro">Share the basics below. No detailed financial information needed.</p>
+                        <div data-id="qm2" id="quickMsg" class="quick-msg-body">
+                            <form data-id="185" id="contactForm">
+                                <div data-id="186" class="form-row">
+                                    <div data-id="187" class="form-group">
+                                        <label data-id="188">Name *</label>
+                                        <input data-id="189" type="text" id="fname" placeholder="John Smith" required />
+                                    </div>
+                                    <div data-id="191" class="form-group">
+                                        <label data-id="192">Phone *</label>
+                                        <input data-id="193" type="tel" id="fphone" placeholder="901-555-0000" required />
+                                    </div>
+                                </div>
+                                <div data-id="194" class="form-group">
+                                    <label data-id="195">Email *</label>
+                                    <input data-id="196" type="email" id="femail" placeholder="john@email.com" required />
+                                </div>
+                                <div data-id="208" class="form-group">
+                                    <label data-id="209">What do you need help with? *</label>
+                                    <textarea data-id="210" id="fmessage" rows="3" placeholder="A sentence or two is enough." required></textarea>
+                                </div>
+                                <button data-id="211" type="submit" class="form-submit" id="form-submit-btn">Send Quick Note</button>
+                                <div data-id="212" id="formSuccess" style="display:none;margin-top:16px;color:#0a0a0a;font-size:13px;background:#eaf5ec;padding:12px 16px;border:1px solid #b9ddb9;border-radius:2px;">&#9989; Your message has been sent! Anthony will be in touch with you shortly.</div>
+                                <div id="formError" style="display:none;margin-top:16px;color:#fff;font-size:13px;background:#b51a32;padding:12px 16px;border-radius:2px;"></div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div data-id="ik0b" class="detailed-intake-label">
+                        <strong>Detailed Client Intake</strong>
+                        <span>For people ready to provide details about their goals, needs, and financial situation.</span>
+                    </div>
                     <div data-id="ik1" id="intake">
 <div data-id="ik6" id="intakeCard" class="intake-card">
                     <div data-id="ik7" class="intake-bar"><div data-id="ik7f" id="intakeBarFill" class="intake-bar-fill"></div></div>
@@ -2131,46 +2168,6 @@
                 </div>
                     </div>
 
-                    <div data-id="qm0" class="quick-msg-wrap">
-                        <a data-id="qm1" href="javascript:void(0)" id="quickMsgToggle" class="quick-msg-link">Prefer to just send a quick message?</a>
-                    </div>
-                    <div data-id="qm2" id="quickMsg" class="quick-msg-body" style="display:none;">
-                    <form data-id="185" id="contactForm">
-                        <div data-id="186" class="form-row">
-                            <div data-id="187" class="form-group">
-                                <label data-id="188">Full Name *</label>
-                                <input data-id="189" type="text" id="fname" placeholder="John Smith" required />
-                            </div>
-                            <div data-id="190" class="form-group">
-                                <label data-id="191">Phone Number *</label>
-                                <input data-id="192" type="tel" id="fphone" placeholder="901-555-0000" required />
-                            </div>
-                        </div>
-                        <div data-id="193" class="form-group">
-                            <label data-id="194">Email Address *</label>
-                            <input data-id="195" type="email" id="femail" placeholder="john@email.com" required />
-                        </div>
-                        <div data-id="196" class="form-group">
-                            <label data-id="197">How can we help you? (choose all that apply)</label>
-                            <div data-id="198" class="chip-grid tight" id="fserviceGroup">
-                                <label data-id="200" class="chip chip-primary"><input type="checkbox" class="cf-service" value="Tax Services"><span class="chip-box"></span><span>Tax Services</span></label>
-                                <label data-id="201" class="chip chip-primary"><input type="checkbox" class="cf-service" value="Bookkeeping &amp; Financial Reporting"><span class="chip-box"></span><span>Bookkeeping &amp; Financial Reporting</span></label>
-                                <label data-id="202" class="chip chip-primary"><input type="checkbox" class="cf-service" value="Business Formation &amp; Compliance"><span class="chip-box"></span><span>Business Formation &amp; Compliance</span></label>
-                                <label data-id="203" class="chip"><input type="checkbox" class="cf-service" value="Financial Strategy &amp; Consulting"><span class="chip-box"></span><span>Financial Strategy &amp; Consulting</span></label>
-                                <label data-id="204" class="chip"><input type="checkbox" class="cf-service" value="Financial Literacy &amp; Coaching"><span class="chip-box"></span><span>Financial Literacy &amp; Coaching</span></label>
-                                <label data-id="205c" class="chip"><input type="checkbox" class="cf-service" value="Credit Analysis &amp; Improvement"><span class="chip-box"></span><span>Credit Analysis &amp; Improvement</span></label>
-                                <label data-id="207b" class="chip"><input type="checkbox" class="cf-service" value="Other"><span class="chip-box"></span><span>Other</span></label>
-                            </div>
-                        </div>
-                        <div data-id="208" class="form-group">
-                            <label data-id="209">Message</label>
-                            <textarea data-id="210" id="fmessage" rows="4" placeholder="Tell us a little about your financial goals..."></textarea>
-                        </div>
-                        <button data-id="211" type="submit" class="form-submit" id="form-submit-btn">Send Message</button>
-                        <div data-id="212" id="formSuccess" style="display:none;margin-top:16px;color:#fff;font-size:13px;background:rgba(255,255,255,0.15);padding:12px 16px;border-radius:2px;">✅ Your message has been sent! Anthony will be in touch with you shortly.</div>
-                        <div id="formError" style="display:none;margin-top:16px;color:#fff;font-size:13px;background:rgba(200,16,46,0.35);padding:12px 16px;border-radius:2px;"></div>
-                    </form>
-                    </div>
                 </div>
             </div>
         </section>
@@ -2815,24 +2812,6 @@
         restore();
         if (cur === 2 && !hasDetails()) { cur = 1; }
         render();
-      })();
-
-      // === QUICK MESSAGE TOGGLE (short form hidden under the wizard) ===
-      (function () {
-        var link = document.getElementById('quickMsgToggle');
-        var box = document.getElementById('quickMsg');
-        if (!link || !box) { return; }
-        link.addEventListener('click', function (e) {
-          e.preventDefault();
-          var open = box.style.display !== 'none';
-          box.style.display = open ? 'none' : 'block';
-          link.textContent = open ? 'Prefer to just send a quick message?' : 'Hide the quick message form';
-          if (!open) {
-            var f = document.getElementById('fname');
-            if (f) { f.focus({ preventScroll: true }); }
-            box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-          }
-        });
       })();
 
       document.getElementById('contactForm').addEventListener('submit', submitForm);
