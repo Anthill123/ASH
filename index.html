@@ -649,8 +649,8 @@
         pointer-events: none; z-index: 0;
       }
 
-      /* One primary action: intake glows, the rest step back. */
-      #hero-intake-btn { animation: ctaPulse 2.8s ease-out 1.6s infinite; }
+      /* One primary action: discovery call glows, intake stays secondary. */
+      #hero-call-btn { animation: ctaPulse 2.8s ease-out 1.6s infinite; }
       @keyframes ctaPulse {
         0%   { box-shadow: 0 0 0 0 rgba(200,16,46,0.55); }
         70%  { box-shadow: 0 0 0 16px rgba(200,16,46,0); }
@@ -710,7 +710,7 @@
       .book-cover:hover { transform: translateY(-8px) scale(1.02); box-shadow: 0 18px 40px rgba(0,0,0,0.45); }
 
       @media (prefers-reduced-motion: reduce) {
-        #hero-content-m3n4 > *, #hero-intake-btn { animation: none !important; opacity: 1 !important; transform: none !important; }
+        #hero-content-m3n4 > *, #hero-call-btn { animation: none !important; opacity: 1 !important; transform: none !important; }
         .reveal-item { opacity: 1 !important; transform: none !important; }
       }
       /* ============ FLASH LAYER: page-wide shine ============ */
@@ -1211,10 +1211,8 @@
                     ASH Financial provides expert financial guidance to help individuals and families achieve lasting financial freedom.
                 </p>
                 <div data-id="44" style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin-top:40px;">
-                    <a data-id="45b" class="btn-red" href="javascript:void(0)" id="hero-intake-btn">Start Client Intake</a>
-                    <a data-id="45c" class="btn-outline" href="javascript:void(0)" data-scroll="contact" id="hero-call-btn">Schedule a Free Discovery Call</a>
-                    <a data-id="45" class="btn-outline" href="javascript:void(0)" id="hero-explore-btn">Explore Services</a>
-                    <a data-id="46" class="btn-outline" href="javascript:void(0)" id="hero-learn-btn">Learn More</a>
+                    <a data-id="45c" class="btn-red" href="javascript:void(0)" data-scroll="contact" id="hero-call-btn">Book a Free Discovery Call</a>
+                    <a data-id="45b" class="btn-outline" href="javascript:void(0)" id="hero-intake-btn">Start Client Intake</a>
                 </div>
             </div>
         </section>
@@ -2256,17 +2254,6 @@
             mobileMenu.classList.remove('open');
           }
         });
-      });
-
-      // === HERO BUTTONS (scrollIntoView for iframe compatibility) ===
-      document.getElementById('hero-explore-btn').addEventListener('click', function(e) {
-        e.preventDefault();
-        document.getElementById('services').scrollIntoView({ behavior: 'smooth' });
-      });
-
-      document.getElementById('hero-learn-btn').addEventListener('click', function(e) {
-        e.preventDefault();
-        document.getElementById('mission').scrollIntoView({ behavior: 'smooth' });
       });
 
       // === FOOTER QUICK LINKS (scrollIntoView for iframe compatibility) ===
